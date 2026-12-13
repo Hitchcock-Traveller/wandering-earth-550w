@@ -1,0 +1,14 @@
+# Local scratch & E2E artifacts
+tmp/
+
+# Dependencies & caches
+studio/node_modules/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local agent workflow state / planning notes
+STATE.md
+GOAL_PRO.md
+studio/PLAN_V2.md
